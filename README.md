@@ -17,7 +17,7 @@
 <div align="right"> 
 
 <details>
-  <summary> <p align="right"> <sup> ${\textsf{friends}}$ </sup> </summary>
+  <summary> <p align="right"> ${\textsf{friends}}$ </summary>
 <p align="right">
 <a href="https://github.com/buildermonyaoi">@buildermonyaoi</a> <a href="https://github.com/swoocket">@swoocket</a> <a href="https://github.com/starsour">@starsour</a>
   </p>
